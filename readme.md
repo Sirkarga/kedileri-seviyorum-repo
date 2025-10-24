@@ -1,0 +1,2 @@
+yeni basliyoruz
+herkes görecek 
